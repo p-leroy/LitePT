@@ -1,2 +1,4 @@
 data
 exp
+*.pyc
+/libs/pointrope/build

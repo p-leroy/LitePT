@@ -3,7 +3,7 @@ import torch
 import logging
 import numpy as np
 from torchmetrics.classification import MulticlassConfusionMatrix
-from torch_scatter import scatter_add
+from pyg_lib.ops import scatter_add
 from torch import Tensor
 
 class BaseMetricResults(dict):

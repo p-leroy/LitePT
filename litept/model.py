@@ -10,7 +10,7 @@ import flash_attn
 import spconv.pytorch as spconv
 import torch
 import torch.nn as nn
-import torch_scatter
+import pyg_lib.ops as torch_scatter
 
 from addict import Dict
 from timm.layers import DropPath
